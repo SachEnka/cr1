@@ -12,3 +12,6 @@ metastore_db/
 derby.log
 _ref*.png
 word/
+screenshots/*.txt
+make_screenshots.py
+__pycache__/

@@ -44,6 +44,20 @@ python main.py
 
 Требуются Java 8+ и Python 3.9+.
 
+## Скриншоты работы
+
+### Подготовка данных
+
+![Подготовка данных](screenshots/01_podgotovka.png)
+
+### Задание 1
+
+![Задание 1](screenshots/02_zadanie1.png)
+
+### Задание 2
+
+![Задание 2](screenshots/03_zadanie2.png)
+
 ## Структура
 
 ```
@@ -52,5 +66,9 @@ cr1/
 ├── main.py
 ├── spark_setup.py
 ├── requirements.txt
-└── README.md
+├── README.md
+└── screenshots/
+    ├── 01_podgotovka.png
+    ├── 02_zadanie1.png
+    └── 03_zadanie2.png
 ```
