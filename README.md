@@ -48,15 +48,15 @@ python main.py
 
 ### Подготовка данных
 
-![Подготовка данных](screenshots/01_podgotovka.png)
+![Подготовка данных](screenshots/prep_data.png)
 
 ### Задание 1
 
-![Задание 1](screenshots/02_zadanie1.png)
+![Задание 1](screenshots/task1_rank.png)
 
 ### Задание 2
 
-![Задание 2](screenshots/03_zadanie2.png)
+![Задание 2](screenshots/task2_categories.png)
 
 ## Структура
 
@@ -68,7 +68,7 @@ cr1/
 ├── requirements.txt
 ├── README.md
 └── screenshots/
-    ├── 01_podgotovka.png
-    ├── 02_zadanie1.png
-    └── 03_zadanie2.png
+    ├── prep_data.png
+    ├── task1_rank.png
+    └── task2_categories.png
 ```
